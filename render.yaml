@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: nexus-assistant
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build:public
+    startCommand: npm run start:public
+    envVars:
+      - key: NODE_VERSION
+        value: 22.18.0
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL
+        sync: false
+      - key: FISH_API_KEY
+        sync: false
+      - key: FISH_VOICE_ID
+        sync: false
+      - key: WEATHER_LOCATION
+        value: Görlitz
