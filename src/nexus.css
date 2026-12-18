@@ -1,0 +1,22 @@
+:root{--cyan:#75e8ff;--line:rgba(128,205,244,.17)}
+body{background:radial-gradient(ellipse at 75% 0%,#102d48 0%,#081624 38%,#050e18 85%)}
+.sidebar{background:linear-gradient(180deg,#0d2030,#091520 60%,#08121d);border-color:#284356}
+.brand-mark{background:radial-gradient(circle,#1e7898,#10283a 70%);box-shadow:0 0 23px #39caff36;border-color:#65dfff88}
+.topbar{background:#07152166;backdrop-filter:blur(14px)}
+.hero-card,.weather-card,.stat-card,.panel,.chat-panel{background:linear-gradient(135deg,#102b3de8,#0b1928ed 70%);border-color:#294759;box-shadow:inset 0 1px 0 #a6eaff0b,0 8px 26px #02081135}
+.hero-card{height:auto;min-height:290px;background:radial-gradient(ellipse at 76% 48%,#155c84 0%,#103650 26%,#0b2132 60%,#0c1d2b 100%)}
+.hero-card:before{content:'';position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(#8adfff0d 1px,transparent 1px),linear-gradient(90deg,#8adfff0d 1px,transparent 1px);background-size:27px 27px;mask-image:linear-gradient(90deg,transparent,black)}
+.hero-copy h2{font-size:clamp(24px,2.7vw,37px);letter-spacing:-1.5px}.reactor{width:205px;height:205px;top:50%;transform:translateY(-50%);border-color:#86eaff55}.reactor-core{box-shadow:0 0 44px #4cdcff77,inset 0 0 25px #55dfff44}
+.weather-expanded{padding:18px 20px;min-height:290px}.weather-expanded select{background:#102b3c;color:#b9eefa;border:1px solid #31566a;border-radius:6px;padding:4px 7px;font:10px 'DM Mono',monospace}
+.weather-reading{display:flex;align-items:center;gap:12px;margin:12px 0}.weather-reading strong{font:600 38px Manrope,sans-serif;color:#d9faff;letter-spacing:-2px}.weather-reading b,.weather-reading small{display:block}.weather-reading b{font-size:13px}.weather-reading small{font-size:10px;color:#88a7b8}
+.weather-metrics,.weather-forecast{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;border-top:1px solid #315064;padding-top:9px}.weather-metrics span,.weather-forecast span{display:block;font:9px 'DM Mono',monospace;color:#86a8b8}.weather-metrics b,.weather-forecast b{display:block;font-size:12px;color:#c5eff6;margin-top:3px}
+.weather-forecast{grid-template-columns:repeat(4,1fr);margin-top:10px}.weather-forecast small{font-size:9px;color:#88a7b8}.weather-message{font-size:12px;color:#91acba}
+.voice-screen{background:radial-gradient(ellipse at 50% 45%,#074d9a 0%,#08346a 32%,#071d38 62%,#040c18 100%)}
+.voice-screen .voice-orb{width:clamp(190px,32vw,350px);background:radial-gradient(circle,#138ce344,transparent 68%);box-shadow:0 0 65px #13aaff44,inset 0 0 45px #45cfff22}
+.holo-hand{position:absolute;width:60%;height:64%;top:9%;left:20%;filter:drop-shadow(0 0 5px #3abfff);opacity:.95}
+.holo-mouth{position:absolute;left:34%;top:68%;width:32%;height:12%;filter:drop-shadow(0 0 5px #62dfff);transform-origin:center;opacity:.8}
+.holo-mouth svg{width:100%;height:100%;overflow:visible}.voice-orb.talking .holo-mouth{animation:mouth-speech .19s ease-in-out infinite alternate;transform:scaleY(calc(1 + var(--level) * 1.7));opacity:1}
+@keyframes mouth-speech{from{transform:scaleY(.75)}to{transform:scaleY(calc(1.1 + var(--level) * 1.7))}}
+.voice-examples{margin:8px 0;color:#9fc4d9;font-size:12px;max-width:460px}.voice-examples summary{cursor:pointer}.voice-examples p{font-size:12px!important;font-weight:400!important}
+@media(prefers-reduced-motion:reduce){.voice-orb.talking .holo-mouth{animation:none!important;transform:none!important}}
+@media(max-width:700px){.hero-card{min-height:220px}.weather-expanded{min-height:250px}.holo-hand{width:58%}}
